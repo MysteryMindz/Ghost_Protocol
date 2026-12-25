@@ -1,10 +1,13 @@
 # Ghost Protocol
 
-**An education and mentorship platform concept connecting students, teachers and sponsors through a role-based web experience.**
+Explore the same mentorship platform as a student, teacher or sponsor through a React prototype with sample data.
 
-[Run locally](#run-locally)
+[Run locally](#run-locally) · [Repository layout](#repository-layout)
 
 > **Project status:** Front-end concept with mock data and client-side navigation; no verified backend, AI inference, real mentorship, funding or messaging service.
+
+**Compare the three roles**  
+Start with a student looking for guidance, then switch to the teacher and sponsor views. Compare the information each role needs before offering mentorship or funding.
 
 ![Illustrative Ghost Protocol workflow: Choose a role: Student / teacher / sponsor → Explore: Profiles & mentorship → Plan: Courses & project ideas → Review: Illustrative impact](docs/portfolio-flow.svg)
 
